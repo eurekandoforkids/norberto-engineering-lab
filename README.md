@@ -13,6 +13,7 @@ Este repositório complementa o [portfólio executivo](https://qbugado-ai-portfo
 | O que você quer examinar? | Evidência |
 | --- | --- |
 | Fronteiras e responsabilidades | [Arquitetura lógica](architecture/module-boundaries.md) |
+| Princípio conceitual de design | [A margem do caos](architecture/edge-of-chaos-design-principle.md) |
 | Por que Monólito Modular? | [ADR-001](decisions/ADR-001-modular-monolith.md) |
 | Como preservar estado após interrupções? | [ADR-002](decisions/ADR-002-persistence.md) |
 | Como tratar identidade e autorização? | [ADR-003](decisions/ADR-003-identity.md) |
